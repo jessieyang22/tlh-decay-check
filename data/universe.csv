@@ -1,0 +1,157 @@
+ticker,name,gics_sector,sleeve
+APA,APA Corporation,Energy,Energy
+BKR,Baker Hughes,Energy,Energy
+COP,ConocoPhillips,Energy,Energy
+CVX,Chevron Corporation,Energy,Energy
+DVN,Devon Energy,Energy,Energy
+EOG,EOG Resources,Energy,Energy
+EQT,EQT Corporation,Energy,Energy
+EXE,Expand Energy,Energy,Energy
+FANG,Diamondback Energy,Energy,Energy
+HAL,Halliburton,Energy,Energy
+KMI,Kinder Morgan,Energy,Energy
+MPC,Marathon Petroleum,Energy,Energy
+OKE,Oneok,Energy,Energy
+OXY,Occidental Petroleum,Energy,Energy
+PSX,Phillips 66,Energy,Energy
+SLB,Schlumberger,Energy,Energy
+TPL,Texas Pacific Land Corporation,Energy,Energy
+TRGP,Targa Resources,Energy,Energy
+VLO,Valero Energy,Energy,Energy
+WMB,Williams Companies,Energy,Energy
+XOM,ExxonMobil,Energy,Energy
+A,Agilent Technologies,Health Care,Health
+ABBV,AbbVie,Health Care,Health
+ABT,Abbott Laboratories,Health Care,Health
+ALGN,Align Technology,Health Care,Health
+AMGN,Amgen,Health Care,Health
+BAX,Baxter International,Health Care,Health
+BDX,Becton Dickinson,Health Care,Health
+BIIB,Biogen,Health Care,Health
+BMY,Bristol Myers Squibb,Health Care,Health
+BSX,Boston Scientific,Health Care,Health
+CAH,Cardinal Health,Health Care,Health
+CI,Cigna,Health Care,Health
+CNC,Centene Corporation,Health Care,Health
+COO,Cooper Companies (The),Health Care,Health
+COR,Cencora,Health Care,Health
+CRL,Charles River Laboratories,Health Care,Health
+CVS,CVS Health,Health Care,Health
+DGX,Quest Diagnostics,Health Care,Health
+DHR,Danaher Corporation,Health Care,Health
+DVA,DaVita,Health Care,Health
+DXCM,Dexcom,Health Care,Health
+ELV,Elevance Health,Health Care,Health
+EW,Edwards Lifesciences,Health Care,Health
+GEHC,GE HealthCare,Health Care,Health
+GILD,Gilead Sciences,Health Care,Health
+HCA,HCA Healthcare,Health Care,Health
+HSIC,Henry Schein,Health Care,Health
+HUM,Humana,Health Care,Health
+IDXX,Idexx Laboratories,Health Care,Health
+ILMN,"Illumina, Inc.",Health Care,Health
+INCY,Incyte,Health Care,Health
+IQV,IQVIA,Health Care,Health
+ISRG,Intuitive Surgical,Health Care,Health
+JNJ,Johnson & Johnson,Health Care,Health
+LH,Labcorp,Health Care,Health
+LLY,Lilly (Eli),Health Care,Health
+MCK,McKesson,Health Care,Health
+MDT,Medtronic,Health Care,Health
+MRK,Merck & Co.,Health Care,Health
+MRNA,Moderna,Health Care,Health
+MTD,Mettler Toledo,Health Care,Health
+PFE,Pfizer,Health Care,Health
+PODD,Insulet Corporation,Health Care,Health
+REGN,Regeneron Pharmaceuticals,Health Care,Health
+RMD,ResMed,Health Care,Health
+RVTY,Revvity,Health Care,Health
+SOLV,Solventum,Health Care,Health
+STE,Steris,Health Care,Health
+SYK,Stryker Corporation,Health Care,Health
+TMO,Thermo Fisher Scientific,Health Care,Health
+UHS,Universal Health Services,Health Care,Health
+UNH,UnitedHealth Group,Health Care,Health
+VEEV,Veeva Systems,Health Care,Health
+VRTX,Vertex Pharmaceuticals,Health Care,Health
+VTRS,Viatris,Health Care,Health
+WAT,Waters Corporation,Health Care,Health
+WST,West Pharmaceutical Services,Health Care,Health
+ZBH,Zimmer Biomet,Health Care,Health
+ZTS,Zoetis,Health Care,Health
+AAPL,Apple Inc.,Information Technology,Tech
+ACN,Accenture,Information Technology,Tech
+ADBE,Adobe Inc.,Information Technology,Tech
+ADI,Analog Devices,Information Technology,Tech
+ADSK,Autodesk,Information Technology,Tech
+AKAM,Akamai Technologies,Information Technology,Tech
+AMAT,Applied Materials,Information Technology,Tech
+AMD,Advanced Micro Devices,Information Technology,Tech
+ANET,Arista Networks,Information Technology,Tech
+APH,Amphenol,Information Technology,Tech
+AVGO,Broadcom,Information Technology,Tech
+CDNS,Cadence Design Systems,Information Technology,Tech
+CDW,CDW Corporation,Information Technology,Tech
+CIEN,Ciena,Information Technology,Tech
+COHR,Coherent Corp.,Information Technology,Tech
+CRM,Salesforce,Information Technology,Tech
+CRWD,CrowdStrike,Information Technology,Tech
+CSCO,Cisco,Information Technology,Tech
+CTSH,Cognizant,Information Technology,Tech
+DDOG,Datadog,Information Technology,Tech
+DELL,Dell Technologies,Information Technology,Tech
+FFIV,"F5, Inc.",Information Technology,Tech
+FICO,Fair Isaac,Information Technology,Tech
+FLEX,Flex Ltd.,Information Technology,Tech
+FSLR,First Solar,Information Technology,Tech
+FTNT,Fortinet,Information Technology,Tech
+GDDY,GoDaddy,Information Technology,Tech
+GEN,Gen Digital,Information Technology,Tech
+GLW,Corning Inc.,Information Technology,Tech
+HPE,Hewlett Packard Enterprise,Information Technology,Tech
+HPQ,HP Inc.,Information Technology,Tech
+IBM,IBM,Information Technology,Tech
+INTC,Intel,Information Technology,Tech
+INTU,Intuit,Information Technology,Tech
+IT,Gartner,Information Technology,Tech
+JBL,Jabil,Information Technology,Tech
+KEYS,Keysight Technologies,Information Technology,Tech
+KLAC,KLA Corporation,Information Technology,Tech
+LITE,Lumentum,Information Technology,Tech
+LRCX,Lam Research,Information Technology,Tech
+MCHP,Microchip Technology,Information Technology,Tech
+MPWR,Monolithic Power Systems,Information Technology,Tech
+MRVL,Marvell Technology,Information Technology,Tech
+MSFT,Microsoft,Information Technology,Tech
+MSI,Motorola Solutions,Information Technology,Tech
+MU,Micron Technology,Information Technology,Tech
+NOW,ServiceNow,Information Technology,Tech
+NTAP,NetApp,Information Technology,Tech
+NVDA,Nvidia,Information Technology,Tech
+NXPI,NXP Semiconductors,Information Technology,Tech
+OKTA,"Okta, Inc.",Information Technology,Tech
+ON,ON Semiconductor,Information Technology,Tech
+ORCL,Oracle Corporation,Information Technology,Tech
+P,Everpure,Information Technology,Tech
+PANW,Palo Alto Networks,Information Technology,Tech
+PLTR,Palantir Technologies,Information Technology,Tech
+PTC,PTC Inc.,Information Technology,Tech
+Q,Qnity Electronics,Information Technology,Tech
+QCOM,Qualcomm,Information Technology,Tech
+ROP,Roper Technologies,Information Technology,Tech
+SMCI,Supermicro,Information Technology,Tech
+SNDK,Sandisk,Information Technology,Tech
+SNPS,Synopsys,Information Technology,Tech
+STX,Seagate Technology,Information Technology,Tech
+SWKS,Skyworks Solutions,Information Technology,Tech
+TDY,Teledyne Technologies,Information Technology,Tech
+TEL,TE Connectivity,Information Technology,Tech
+TER,Teradyne,Information Technology,Tech
+TRMB,Trimble Inc.,Information Technology,Tech
+TWLO,Twilio,Information Technology,Tech
+TXN,Texas Instruments,Information Technology,Tech
+TYL,Tyler Technologies,Information Technology,Tech
+VRSN,Verisign,Information Technology,Tech
+WDAY,"Workday, Inc.",Information Technology,Tech
+WDC,Western Digital,Information Technology,Tech
+ZBRA,Zebra Technologies,Information Technology,Tech
